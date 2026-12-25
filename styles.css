@@ -16,7 +16,7 @@ a{color:inherit}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-weig
 .mobile-menu{position:sticky;top:64px;z-index:49;background:var(--forest);padding:1rem;display:flex;flex-direction:column;gap:.4rem}
 .mobile-menu a{color:#fff;text-decoration:none;font-weight:700;padding:.6rem .4rem;border-bottom:1px solid rgba(255,255,255,.25)}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;padding:clamp(2rem,6vw,5rem) clamp(1rem,5vw,4rem) 4rem;max-width:1500px;margin:auto}
-.hero h1{font-size:clamp(3rem,8.5vw,6.8rem);font-weight:800;letter-spacing:-.02em}.hero h1 em{color:var(--forest);font-style:normal;text-decoration:underline;text-decoration-color:var(--sage);text-decoration-thickness:.09em;text-underline-offset:.12em}
+.hero h1{font-size:clamp(3rem,6.2vw,5.4rem);font-weight:800;letter-spacing:-.02em}.hero h1 em{color:var(--forest);font-style:normal;text-decoration:underline;text-decoration-color:var(--sage);text-decoration-thickness:.09em;text-underline-offset:.12em}
 .lede{font-size:1.15rem;max-width:34rem}.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}
 .btn{text-decoration:none;font-weight:700;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ink);display:inline-block}
 .btn.solid{background:var(--forest);border-color:var(--forest);color:#fff}.btn.ghost{background:transparent}
